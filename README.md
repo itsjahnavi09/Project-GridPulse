@@ -16,7 +16,7 @@ analysis, and visualization.
 ![Dashboard](screenshots/Dashboard.png)
 
 ### Consumption Analysis
-![Consumption Charts](screenshots/screenshots/Consumption-patterns.jpeg)
+![Consumption Charts](screenshots/Consumption-patterns.jpeg)
 
 ### Processed Data
 ![Processed Data](screenshots/Processed-Data.png)
