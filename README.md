@@ -10,6 +10,17 @@ the application transforms raw electricity consumption data into
 meaningful insights through data preprocessing, statistical
 analysis, and visualization.
 
+## Application Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/Dashboard.png)
+
+### Consumption Analysis
+![Consumption Charts](screenshots/Consumption-patterns.png)
+
+### Processed Data
+![Processed Data](screenshots/Processed-Data.png)
+
 ## Features
 
 - Automatic dataset downloading and extraction
